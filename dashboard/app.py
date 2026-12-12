@@ -56,11 +56,8 @@ st.markdown(
         padding-top: 2rem !important;
     }
 
-    section[data-testid="stSidebar"] * {
-        color: #f5f7fa !important;
-    }
-
-    .brand {
+    .brand 
+    {
         font-size: 28px;
         font-weight: 700;
         letter-spacing: 2px;

@@ -12,3 +12,4 @@ data/processed/*
 .vscode/
 **/.streamlit/secrets.toml
 backend/snowflake_connection.py
+venv_old/

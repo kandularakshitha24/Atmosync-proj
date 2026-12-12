@@ -71,7 +71,7 @@ for message in consumer:
 
 		writer = csv.writer(file)
 
-		writer.writerow([
+		writer.writerow ( 
 			data["timestamp"],
 			data["container_id"],
 			data["commodity"],
@@ -83,7 +83,7 @@ for message in consumer:
 			temperature_risk,
 			humidity_risk,
 			risk_status
-		])
+		)
 
 
 	print(
